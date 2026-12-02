@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1812-determine-color-of-a-chessboard-square](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2129-capitalize-the-title](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/2129-capitalize-the-title) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -401,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0492-construct-the-rectangle](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/0492-construct-the-rectangle) |
 | [0812-largest-triangle-area](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/0812-largest-triangle-area) |
 | [0973-k-closest-points-to-origin](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/0973-k-closest-points-to-origin) |
+| [1812-determine-color-of-a-chessboard-square](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [2409-count-days-spent-together](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
