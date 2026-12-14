@@ -178,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2409-count-days-spent-together](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/2409-count-days-spent-together) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/3042-count-prefix-and-suffix-pairs-i) |
+| [3340-check-balanced-string](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/3340-check-balanced-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
