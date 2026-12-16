@@ -513,4 +513,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/1051-height-checker) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
