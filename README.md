@@ -433,6 +433,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/0319-bulb-switcher) |
 | [0492-construct-the-rectangle](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/0492-construct-the-rectangle) |
 | [0812-largest-triangle-area](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/0812-largest-triangle-area) |
 | [0973-k-closest-points-to-origin](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/0973-k-closest-points-to-origin) |
@@ -528,4 +529,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0176-second-highest-salary](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/0176-second-highest-salary) |
 | [0177-nth-highest-salary](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/0177-nth-highest-salary) |
 | [0182-duplicate-emails](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/0182-duplicate-emails) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/BodellaYatheeswarReddy/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
